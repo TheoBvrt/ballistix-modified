@@ -1,0 +1,104 @@
+{
+  "airraidsiren": {
+    "sounds": [
+      "ballistix:airraidsiren"
+    ],
+    "subtitle": "subtitles.ballistix.airraidsiren"
+  },
+  "antimatterexplosion": {
+    "sounds": [
+      "ballistix:antimatterexplosion"
+    ],
+    "subtitle": "subtitles.ballistix.antimatterexplosion"
+  },
+  "ciwsturretfiring": {
+    "sounds": [
+      "ballistix:ciwsturretfiring"
+    ],
+    "subtitle": "subtitles.ballistix.ciwsturretfiring"
+  },
+  "darkmatter": {
+    "sounds": [
+      "ballistix:darkmatter"
+    ],
+    "subtitle": "subtitles.ballistix.darkmatter"
+  },
+  "empexplosion": {
+    "sounds": [
+      "ballistix:empexplosion"
+    ],
+    "subtitle": "subtitles.ballistix.empexplosion"
+  },
+  "endothermicbeam": {
+    "sounds": [
+      "ballistix:endothermicbeam"
+    ],
+    "subtitle": "subtitles.ballistix.endothermicbeam"
+  },
+  "firecontrolradar": {
+    "sounds": [
+      "ballistix:firecontrolradar"
+    ],
+    "subtitle": "subtitles.ballistix.firecontrolradar"
+  },
+  "hypersonicexplosion": {
+    "sounds": [
+      "ballistix:hypersonicexplosion"
+    ],
+    "subtitle": "subtitles.ballistix.hypersonicexplosion"
+  },
+  "laserturretfiring": {
+    "sounds": [
+      "ballistix:laserturretfiring"
+    ],
+    "subtitle": "subtitles.ballistix.laserturretfiring"
+  },
+  "missile_launch_rocketlauncher": {
+    "sounds": [
+      "ballistix:missile_launch_rocketlauncher"
+    ],
+    "subtitle": "subtitles.ballistix.missile_launch_rocketlauncher"
+  },
+  "missile_launch_silo": {
+    "sounds": [
+      "ballistix:missile_launch_silo"
+    ],
+    "subtitle": "subtitles.ballistix.missile_launch_silo"
+  },
+  "nuclearexplosion": {
+    "sounds": [
+      "ballistix:nuclearexplosion"
+    ],
+    "subtitle": "subtitles.ballistix.nuclearexplosion"
+  },
+  "radar": {
+    "sounds": [
+      "ballistix:radar"
+    ],
+    "subtitle": "subtitles.ballistix.radar"
+  },
+  "railgunkinetic": {
+    "sounds": [
+      "ballistix:railgunkinetic"
+    ],
+    "subtitle": "subtitles.ballistix.railgunkinetic"
+  },
+  "rodhittingground": {
+    "sounds": [
+      "ballistix:rodhittingground"
+    ],
+    "subtitle": "subtitles.ballistix.rodhittingground"
+  },
+  "sonicexplosion": {
+    "sounds": [
+      "ballistix:sonicexplosion"
+    ],
+    "subtitle": "subtitles.ballistix.sonicexplosion"
+  },
+  "vlslaunch": {
+    "sounds": [
+      "ballistix:vlslaunch"
+    ],
+    "subtitle": "subtitles.ballistix.vlslaunch"
+  }
+}
